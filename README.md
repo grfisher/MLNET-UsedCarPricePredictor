@@ -50,3 +50,7 @@ Then send requests to the API using the included `UsedCarPriceApi.http` file or 
 
 - The repository is already initialized with git and pushed to GitHub.
 - Update `appsettings.json` if you need custom API settings.
+
+## License
+
+This project is licensed under the MIT License. See `LICENSE` for details.
