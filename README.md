@@ -36,6 +36,13 @@ cd UsedCarPriceApi
 dotnet run
 ```
 
+From the root folder`MLNET-UsedCarPricePredictor`:
+
+```powershell
+.\Build-Model.ps1
+dotnet run
+```
+
 Then send requests to the API using the included `UsedCarPriceApi.http` file or any HTTP client.
 
 ## Project Structure
