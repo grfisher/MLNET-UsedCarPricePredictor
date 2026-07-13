@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Rider files
+.idea/
+*.sln.iml
+
+# ASP.NET Core files
+appsettings.Development.json
+
+# NuGet
+*.nupkg
+packages/
+
+# JetBrains Rider
+*.DotSettings.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# OneDrive sync
+~$*
