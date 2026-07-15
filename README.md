@@ -176,8 +176,6 @@ It responds with:
 - `CarData` and `CarPrediction`
   - define the input and output contract for both training and API
 
-If you want, I can also turn this into a single “create app from scratch” checklist with exact commands.
-
 ## Notes
 
 - The repository is already initialized with git and pushed to GitHub.
